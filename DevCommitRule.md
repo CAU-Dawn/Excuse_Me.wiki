@@ -1,1 +1,1 @@
-/Users/leeajin/Downloads/Dev_Commit_Rule.jpeg
+(http:///Users/leeajin/Downloads/Dev_Commit_Rule.jpeg)
