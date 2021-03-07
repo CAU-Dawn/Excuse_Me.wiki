@@ -1,0 +1,1 @@
+/Users/leeajin/Downloads/Dev_Commit_Rule.jpeg
